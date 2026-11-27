@@ -1,0 +1,110 @@
+/* Grundgerüst */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #5286c1; /* ORF Blau */
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+}
+
+/* Header */
+header {
+  background-color: #4377b2;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  background-color: #d91c1c; /* ORF Rot */
+  padding: 2px 6px;
+}
+
+/* Grid oben */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  padding: 10px;
+  background-color: #e9eff5;
+}
+
+.box {
+  background-color: #2b5482;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 110px;
+}
+
+.box.big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.box small {
+  color: #a3c6ee;
+  text-transform: uppercase;
+}
+
+.box h2, .box h3 {
+  margin: 5px 0 0 0;
+}
+
+/* Aufklapp-Liste */
+main {
+  padding: 15px 20px;
+}
+
+h4 {
+  background-color: #4377b2;
+  color: white;
+  padding: 5px 10px;
+  margin: 20px 0 5px 0;
+}
+
+details {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 5px;
+}
+
+summary {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+summary span {
+  color: #4377b2;
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+  margin-right: 8px;
+}
+
+details p {
+  margin: 10px 0 5px 15px;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* Footer */
+footer {
+  background-color: #2b5482;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 12px;
+}
